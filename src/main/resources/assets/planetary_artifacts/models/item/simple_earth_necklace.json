@@ -1,0 +1,7 @@
+
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "planetary_artifacts:item/simple_earth_necklace"
+  }
+}

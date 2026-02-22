@@ -1,0 +1,30 @@
+{
+  "itemGroup.planetary_artifacts": "Planetary Artifacts",
+
+  "item.planetary_artifacts.venus_proof": "Endorsement From Venus",
+  "item.planetary_artifacts.simple_earth_necklace": "Simple Earth Necklace",
+  "item.planetary_artifacts.moon_necklace": "Moon Necklace",
+  "item.planetary_artifacts.mercury_cloak": "Mercury Cloak",
+  "item.planetary_artifacts.mars_cloak": "Mars Cloak",
+  "item.planetary_artifacts.earth_endorsement": "Earth Endorsement",
+  "item.planetary_artifacts.moon_endorsement": "Moon Endorsement",
+  "item.planetary_artifacts.universe_endorsement": "Universe Endorsement",
+
+  "curios.identifier.endorsement": "Endorsement",
+  "curios.identifier.cloak": "Cloak",
+
+  "curios.modifiers.endorsement": "When in Endorsement Slot",
+  "item.planetary_artifacts.common": "When in Slot:",
+  "item.venus_proof.des1": "+10 Max Health",
+  "item.simple_earth_necklace.des1": "+2 Armor",
+  "item.mars_cloak.des1": "+10% Attack Speed",
+  "item.moon_necklace.des1": "+2 ARMOR TOUGHNESS",
+  "item.mercury_cloak.des1": "+10% Movement Speed,and get Fire Resistance",
+  "item.moon_endorsement.des1": "+50% Armor Toughness",
+  "item.earth_endorsement.des1": "+50% Armor",
+  "item.planetary_artifacts.uni01": "+20% Movement Speed",
+  "item.planetary_artifacts.uni02": "+20% Attack Speed",
+  "item.planetary_artifacts.uni03": "+50% Max Health",
+  "item.planetary_artifacts.uni04": "+100% Armor",
+  "item.planetary_artifacts.uni05": "+100% Armor Toughness"
+}

@@ -1,0 +1,31 @@
+{
+  "item.planetary_artifacts.venus_proof": "金星之证",
+  "item.planetary_artifacts.simple_earth_necklace": "简陋的地球项链",
+  "item.planetary_artifacts.moon_necklace": "月球项链",
+  "item.planetary_artifacts.mercury_cloak": "水星披风",
+  "item.planetary_artifacts.mars_cloak": "火星披风",
+
+  "curios.identifier.endorsement": "认可之证",
+  "curios.identifier.cloak": "披风",
+
+  "curios.modifiers.endorsement": "佩戴时：",
+  "item.planetary_artifacts.common": "佩戴时：",
+
+  "item.venus_proof.des1": "+10 最大生命值",
+  "item.simple_earth_necklace.des1": "+2 护甲值",
+  "item.mars_cloak.des1": "+10% 攻击速度",
+  "item.moon_necklace.des1": "+2 盔甲韧性",
+  "item.mercury_cloak.des1": "+10% 移动速度并且获得抗火效果",
+  "item.planetary_artifacts.earth_endorsement": "地球之证",
+  "item.planetary_artifacts.moon_endorsement": "月球之证",
+  "item.moon_endorsement.des1": "+50% 盔甲韧性",
+  "item.earth_endorsement.des1": "+50% 护甲值",
+  "itemGroup.planetary_artifacts": "星球饰品",
+  "item.planetary_artifacts.uni01": "+20% 移动速度",
+  "item.planetary_artifacts.uni02": "+20% 攻速",
+  "item.planetary_artifacts.uni03": "+50% 最大生命值",
+  "item.planetary_artifacts.uni04": "+100% 护甲值",
+  "item.planetary_artifacts.uni05": "+100% 盔甲韧性",
+  "item.planetary_artifacts.universe_endorsement": "寰宇之认可"
+
+}
