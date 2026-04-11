@@ -12,10 +12,6 @@ public class EarthEndorsement extends PArtifactsBase {
     public EarthEndorsement(Properties pProperties, String tooltip) {
         super(pProperties, tooltip);
     }
-
-    public EarthEndorsement(Properties pProperties) {
-        super(pProperties);
-    }
     private static final UUID ARMOR_UUID = UUID.fromString("ee10fddd-b821-40fc-8a45-ec73c7224fe3");
 
     @Override

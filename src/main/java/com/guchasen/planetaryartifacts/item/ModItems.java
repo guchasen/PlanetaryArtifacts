@@ -10,10 +10,6 @@ import net.minecraft.world.item.Rarity;
 
 public class ModItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, PlanetaryArtifacts.MOD_ID);
-    /*
-        public static final RegistryObject<Item> NIGHT_VISION_GEM = ITEMS.register("night_vision_gem",
-            () -> new NightVisionGemItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
-     */
     public static final RegistryObject<Item> VENUS_PROOF = ITEMS.register("venus_proof", 
         () -> new VenusProofItem(new Item.Properties().rarity(Rarity.RARE),"item.venus_proof.des1"));
     public static final RegistryObject<Item> SIMPLE_EARTH_NECKLACE = ITEMS.register("simple_earth_necklace",

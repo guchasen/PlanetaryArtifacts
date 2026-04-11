@@ -3,6 +3,7 @@ package com.guchasen.planetaryartifacts.item.partifacts;
 import com.guchasen.planetaryartifacts.item.PArtifactsBase;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ItemStack;
@@ -12,27 +13,18 @@ import java.util.UUID;
 
 public class MercuryCloak extends PArtifactsBase {
     private static final UUID MOVEMENT_SPEED_UUID = UUID.fromString("65611cb3-b61a-418e-8ce2-fbb5281ec119");
-    private String tooltip;
     public MercuryCloak(Properties pProperties, String tooltip) {
         super(pProperties, tooltip);
     }
-
-    public MercuryCloak(Properties pProperties) {
-        super(pProperties);
-    }
-
     @Override
-    public void curioTick(SlotContext slotContext, ItemStack stack) {
-        if(slotContext.entity().tickCount % 20 == 0){
-            this.applyAttributes(slotContext, stack);
-            var entity = slotContext.entity();
-            if(!entity.hasEffect(MobEffects.FIRE_RESISTANCE)){
-                MobEffectInstance effectInstance = new MobEffectInstance(MobEffects.FIRE_RESISTANCE, Integer.MAX_VALUE, 0, false, false,true);
-                entity.addEffect(effectInstance);
-            }
+    public void onEquip(SlotContext slotContext, ItemStack prevStack, ItemStack stack) {
+        super.onEquip(slotContext, prevStack, stack);
+        LivingEntity entity = slotContext.entity();
+        if(!entity.hasEffect(MobEffects.FIRE_RESISTANCE)){
+            MobEffectInstance effectInstance = new MobEffectInstance(MobEffects.FIRE_RESISTANCE, Integer.MAX_VALUE, 0, false, false,true);
+            entity.addEffect(effectInstance);
         }
     }
-
     @Override
     public void onUnequip(SlotContext slotContext, ItemStack newStack, ItemStack stack) {
         super.onUnequip(slotContext, newStack, stack);
@@ -40,7 +32,6 @@ public class MercuryCloak extends PArtifactsBase {
             slotContext.entity().removeEffect(MobEffects.FIRE_RESISTANCE);
         }
     }
-
     @Override
     public void applyAttributes(SlotContext slotContext, ItemStack stack) {
         var attributes = slotContext.entity().getAttributes();
@@ -56,7 +47,6 @@ public class MercuryCloak extends PArtifactsBase {
         }
 
     }
-
     @Override
     public void removeAttributes(SlotContext slotContext) {
         var attributes = slotContext.entity().getAttributes();

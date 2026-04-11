@@ -15,12 +15,6 @@ import java.util.List;
 import java.util.UUID;
 
 public class UniverseEndorsement extends PArtifactsBase {
-
-    private String tooltip;
-    public UniverseEndorsement(Properties pProperties, String tooltip) {
-        super(pProperties, tooltip);
-    }
-
     public UniverseEndorsement(Properties pProperties) {
         super(pProperties);
     }

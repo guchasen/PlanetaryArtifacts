@@ -1,6 +1,8 @@
 package com.guchasen.planetaryartifacts.item.partifacts;
 
 import com.guchasen.planetaryartifacts.item.PArtifactsBase;
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+import net.minecraft.world.entity.ai.attributes.AttributeMap;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ItemStack;
@@ -9,13 +11,8 @@ import top.theillusivec4.curios.api.SlotContext;
 import java.util.UUID;
 
 public class MoonEndorsement extends PArtifactsBase {
-    private String tooltip;
     public MoonEndorsement(Properties pProperties, String tooltip) {
         super(pProperties, tooltip);
-    }
-
-    public MoonEndorsement(Properties pProperties) {
-        super(pProperties);
     }
     private static final UUID ARMOR_TOUGHNESS_UUID = UUID.fromString("f58d9935-8cb4-45e9-bb11-f05d53b9a921");
     @Override
@@ -35,6 +32,12 @@ public class MoonEndorsement extends PArtifactsBase {
 
     @Override
     public void removeAttributes(SlotContext slotContext) {
-
+        AttributeMap attributes = slotContext.entity().getAttributes();
+        if (attributes.hasAttribute(Attributes.ARMOR_TOUGHNESS)) {
+            AttributeInstance instance = attributes.getInstance(Attributes.ARMOR_TOUGHNESS);
+            if (instance != null) {
+                instance.removeModifier(ARMOR_TOUGHNESS_UUID);
+            }
+        }
     }
 }

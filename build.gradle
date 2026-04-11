@@ -85,11 +85,6 @@ dependencies {
     // Use the full Curios API jar at runtime
     runtimeOnly(fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}"))
 
-   //compileOnly fg.deobf("top.theillusivec4.curios:curios-forge:5.9.1+1.20.1")
-   //implementation "top.theillusivec4.curios:curios-forge:${curios_version}"
-   //runtimeOnly "top.theillusivec4.curios:curios-forge:5.9.1+1.20.1"
-   //compileOnly "top.theillusivec4.curios:curios-forge:5.9.1+1.20.1:api"
-    //https://modmaven.dev/top/theillusivec4/curios/curios-forge/5.9.1+1.20.1/curios-forge-5.9.1+1.20.1-api.jar
 }
 
 

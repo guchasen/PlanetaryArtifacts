@@ -12,17 +12,10 @@ import top.theillusivec4.curios.api.SlotContext;
 import java.util.UUID;
 
 public class MarsCloak extends PArtifactsBase {
-    private String tooltip;
     private static final UUID ATTACK_SPEED_UUID = UUID.fromString("f5bcb992-c451-4e98-87b5-2f0e99d36637");
     public MarsCloak(Properties pProperties, String tooltip) {
         super(pProperties, tooltip);
     }
-
-    public MarsCloak(Properties pProperties) {
-        super(pProperties);
-    }
-
-
     @Override
     public void applyAttributes(SlotContext slotContext, ItemStack stack) {
         var attributes = slotContext.entity().getAttributes();

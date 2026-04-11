@@ -9,39 +9,12 @@ import top.theillusivec4.curios.api.SlotContext;
 import java.util.UUID;
 
 public class MoonNecklace extends PArtifactsBase {
-    private String tooltip;
     private static final UUID ARMOR_TOUGHNESS_UUID = UUID.fromString("76690676-f48d-4c04-9f88-f4bf1d1587e7");
 
     public MoonNecklace(Properties pProperties, String tooltip) {
         super(pProperties, tooltip);
     }
-
-    public MoonNecklace(Properties pProperties) {
-        super(pProperties);
-    }
-
-
     @Override
-//    public void curioTick(SlotContext slotContext, ItemStack stack) {
-//        if(slotContext.entity().tickCount % 20 == 0){
-//            applyAttributes(slotContext, stack);
-//        }
-//    }
-
-
-//    @Override
-//    public void onEquip(SlotContext slotContext, ItemStack prevStack, ItemStack stack) {
-//
-//        applyAttributes(slotContext, stack);
-//    }
-//
-//    @Override
-//    public void onUnequip(SlotContext slotContext, ItemStack newStack, ItemStack stack) {
-//
-//        removeAttributes(slotContext);
-//    }
-
-
     public void applyAttributes(SlotContext slotContext, ItemStack stack) {
         var attributes = slotContext.entity().getAttributes();
         if (attributes.hasAttribute(Attributes.ARMOR_TOUGHNESS)) {
